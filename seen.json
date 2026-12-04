@@ -75,16 +75,18 @@
   "1480767215": "2026-12-04T08:51:05.068806+00:00"
  },
  "trending_seen": {
+  "andrewyng/openworker": "2026-12-04T17:40:39.606511+00:00",
+  "bitcoin/bitcoin": "2026-12-04T17:40:39.606511+00:00",
   "cursor/plugins": "2026-12-03T15:34:22.496730+00:00",
   "elementalsouls/claude-bughunter": "2026-11-30T23:56:59.144361+00:00",
   "google-labs-code/stitch-skills": "2026-11-30T23:56:59.144361+00:00",
   "hkuds/cli-anything": "2026-12-04T08:51:05.068806+00:00",
   "jingyaogong/minimind": "2026-12-03T15:34:22.496730+00:00",
+  "mattpocock/skills": "2026-12-04T17:40:39.606511+00:00",
   "mvanhorn/last30days-skill": "2026-12-02T12:50:32.774747+00:00",
   "obra/superpowers": "2026-12-03T15:34:22.496730+00:00",
   "openvinotoolkit/openvino": "2026-12-04T08:51:05.068806+00:00",
-  "toeverything/affine": "2026-11-27T14:38:38.638789+00:00",
-  "xiaoyouchr/ghost-downloader-3": "2026-11-27T14:38:38.638789+00:00",
-  "zhouxiaoka/autoclip": "2026-11-27T14:38:38.638789+00:00"
+  "thesysdev/openui": "2026-12-04T17:40:39.606511+00:00",
+  "universidade-livre/ciencia-da-computacao": "2026-12-04T17:40:39.606511+00:00"
  }
 }
