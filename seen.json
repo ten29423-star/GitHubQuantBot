@@ -54,7 +54,6 @@
   "copilotkit/openbot": "2026-12-12T19:13:51.465572+00:00",
   "danieldaeschle/rusty-teams": "2026-12-15T10:56:02.474871+00:00",
   "dietrichgebert/ponytail": "2026-12-12T03:34:03.368279+00:00",
-  "forcedotcom/sf-skills": "2026-12-10T19:58:45.118531+00:00",
   "gofiber/fiber": "2026-12-16T22:51:54.908464+00:00",
   "google-gemini/gemini-skills": "2026-12-17T15:57:16.022370+00:00",
   "heygen-com/hyperframes": "2026-12-14T13:25:19.547522+00:00",
@@ -62,11 +61,8 @@
   "jamwithai/production-agentic-rag-course": "2026-12-16T15:48:06.348318+00:00",
   "keygraphhq/shannon": "2026-12-13T23:58:36.645965+00:00",
   "kkkkhazix/khazix-skills": "2026-12-12T03:34:03.368279+00:00",
-  "koala73/worldmonitor": "2026-12-10T19:58:45.118531+00:00",
   "mattpocock/skills": "2026-12-15T10:56:02.474871+00:00",
   "mervinpraison/praisonai": "2026-12-12T03:34:03.368279+00:00",
-  "minimax-ai/minimax-code": "2026-12-10T19:58:45.118531+00:00",
-  "nousresearch/hermes-agent": "2026-12-10T19:58:45.118531+00:00",
   "obra/superpowers": "2026-12-15T10:56:02.474871+00:00",
   "openai/plugins": "2026-12-15T10:56:02.474871+00:00",
   "openai/skills": "2026-12-14T13:25:19.547522+00:00",
@@ -77,7 +73,6 @@
   "twobirdsfly/hentai-park": "2026-12-12T19:13:51.465572+00:00",
   "vllm-project/vllm-ascend": "2026-12-16T15:48:06.348318+00:00",
   "weave-os/router": "2026-12-12T03:34:03.368279+00:00",
-  "zaneris/passenger": "2026-12-16T15:48:06.348318+00:00",
-  "zed-industries/gpui": "2026-12-10T19:58:45.118531+00:00"
+  "zaneris/passenger": "2026-12-16T15:48:06.348318+00:00"
  }
 }
